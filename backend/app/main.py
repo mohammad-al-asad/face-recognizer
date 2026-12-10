@@ -5,6 +5,11 @@ Flask application factory — main entry point for the Face Recognizer API.
 from flask import Flask, jsonify
 from flask_cors import CORS
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from app.core.config import Config
 from app.api.routes import register_blueprints
 from app.db.database import init_db, close_db
