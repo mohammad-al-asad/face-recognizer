@@ -17,6 +17,8 @@ from app.ml.model import load_models
 from app.api.auth_routes import seed_admin_user
 from app.utils.logger import get_logger, setup_request_logging
 
+import utils.transport
+import utils.session
 logger = get_logger(__name__)
 
 
